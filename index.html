@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filter Sidebar UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>FILTER SIDEBAR UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+<div class="comparison">
+<section class="column">
+<h2>BASIC FILTER SIDEBAR UI</h2>
+<div class="filter-panel basic-panel" data-panel="basic">
+  <div class="panel-header"><span class="filter-symbol">☷</span><strong>Filter</strong><button class="icon-btn close-btn" aria-label="Close filters">×</button></div>
+  <label class="search-box"><span>⌕</span><input class="filter-search" placeholder="Search" aria-label="Search filters"></label>
+  <div class="filter-section" data-section="category">
+    <button class="section-heading"><b>Category</b><span>⌃</span></button>
+    <div class="section-content radio-list">
+      <label><input type="radio" name="basic-category" value="All" checked> All</label>
+      <label><input type="radio" name="basic-category" value="Laptops"> Laptops</label>
+      <label><input type="radio" name="basic-category" value="Smartphones"> Smartphones</label>
+      <label><input type="radio" name="basic-category" value="Accessories"> Accessories</label>
+    </div>
+  </div>
+  <div class="filter-section" data-section="brand">
+    <button class="section-heading"><b>Brand</b><span>⌃</span></button>
+    <div class="section-content chip-list">
+      <button class="chip">Apple</button><button class="chip">Samsung</button><button class="chip">Xiaomi</button><button class="chip">Oppo</button><button class="chip">Vivo</button><button class="chip">Realme</button>
+    </div>
+  </div>
+  <div class="filter-section" data-section="availability">
+    <button class="section-heading"><b>Availability</b><span>⌃</span></button>
+    <div class="section-content toggle-row"><label class="switch"><input type="checkbox"><span></span></label><span>In stock only</span></div>
+  </div>
+  <div class="filter-section" data-section="storage">
+    <button class="section-heading"><b>Storage</b><span>⌃</span></button>
+    <div class="section-content check-list">
+      <label><input type="checkbox" value="128 GB"> 128 GB</label><label><input type="checkbox" value="256 GB"> 256 GB</label><label><input type="checkbox" value="512 GB"> 512 GB</label><label><input type="checkbox" value="1 TB"> 1 TB</label>
+    </div>
+  </div>
+  <div class="filter-section" data-section="price">
+    <button class="section-heading"><b>Price Range</b><span>⌃</span></button>
+    <div class="section-content price-content"><div class="range-labels"><span>₹<output class="min-value">5,000</output></span><span>₹<output class="max-value">1,00,000</output></span></div><input class="price-slider" type="range" min="5000" max="100000" step="1000" value="100000" aria-label="Maximum price"></div>
+  </div>
+  <div class="filter-section" data-section="color">
+    <button class="section-heading"><b>Color</b><span>⌃</span></button>
+    <div class="section-content colors"><button class="swatch black" aria-label="Black"></button><button class="swatch silver" aria-label="Silver"></button><button class="swatch blue" aria-label="Blue"></button><button class="swatch gold" aria-label="Gold"></button><button class="swatch green" aria-label="Green"></button></div>
+  </div>
+  <div class="filter-section" data-section="sort">
+    <button class="section-heading"><b>Sort by</b><span>⌃</span></button>
+    <div class="section-content"><select class="sort-select"><option>Popularity</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Newest First</option></select></div>
+  </div>
+  <div class="filter-actions"><button class="clear-btn">Reset</button><button class="apply-btn">Apply</button></div>
+</div>
+</section>
+
+<section class="column">
+<h2>PREMIUM FILTER SIDEBAR UI</h2>
+<div class="filter-panel premium-panel" data-panel="premium">
+  <div class="panel-header"><span class="filter-symbol">☷</span><strong>Filter</strong><button class="icon-btn close-btn" aria-label="Close filters">×</button></div>
+  <label class="search-box premium-search"><span>⌕</span><input class="filter-search" placeholder="Search filters..." aria-label="Search filters"><button class="search-filter-btn" aria-label="Search">☷</button></label>
+  <div class="filter-section" data-section="category">
+    <button class="section-heading"><b>Category</b><span>⌃</span></button>
+    <div class="section-content radio-list">
+      <label><input type="radio" name="premium-category" value="All"> All <small>120</small></label>
+      <label><input type="radio" name="premium-category" value="Laptops"> Laptops <small>85</small></label>
+      <label><input type="radio" name="premium-category" value="Smartphones" checked> Smartphones <small>72</small></label>
+      <label><input type="radio" name="premium-category" value="Accessories"> Accessories <small>45</small></label>
+    </div>
+  </div>
+  <div class="filter-section" data-section="brand">
+    <button class="section-heading"><b>Brand</b><span class="count">1</span><span>⌃</span></button>
+    <div class="section-content chip-list">
+      <button class="chip active">Apple</button><button class="chip">Samsung</button><button class="chip">Xiaomi</button><button class="chip">Oppo</button><button class="chip">Vivo</button><button class="chip">Realme</button>
+    </div>
+  </div>
+  <div class="filter-section" data-section="availability">
+    <button class="section-heading"><b>Availability</b><span>⌃</span></button>
+    <div class="section-content toggle-row"><label class="switch"><input type="checkbox"><span></span></label><span>In stock only</span></div>
+  </div>
+  <div class="filter-section" data-section="storage">
+    <button class="section-heading"><b>Storage</b><span class="count">1</span><span>⌃</span></button>
+    <div class="section-content check-list">
+      <label><input type="checkbox" value="128 GB" checked> 128 GB <small>120</small></label><label><input type="checkbox" value="256 GB"> 256 GB <small>85</small></label><label><input type="checkbox" value="512 GB"> 512 GB <small>72</small></label><label><input type="checkbox" value="1 TB"> 1 TB <small>45</small></label>
+    </div>
+  </div>
+  <div class="filter-section" data-section="price">
+    <button class="section-heading"><b>Price Range</b><span>⌃</span></button>
+    <div class="section-content price-content"><div class="range-labels"><span>₹<output class="min-value">5,000</output></span><span>₹<output class="max-value">85,000</output></span></div><input class="price-slider" type="range" min="5000" max="100000" step="1000" value="85000" aria-label="Maximum price"></div>
+  </div>
+  <div class="filter-section" data-section="color">
+    <button class="section-heading"><b>Color</b><span>⌃</span></button>
+    <div class="section-content colors"><button class="swatch black selected" aria-label="Black"></button><button class="swatch silver" aria-label="Silver"></button><button class="swatch blue" aria-label="Blue"></button><button class="swatch gold" aria-label="Gold"></button><button class="swatch green" aria-label="Green"></button></div>
+  </div>
+  <div class="filter-section" data-section="sort">
+    <button class="section-heading"><b>Sort by</b><span>⌃</span></button>
+    <div class="section-content"><select class="sort-select"><option>Popularity</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Newest First</option></select></div>
+  </div>
+  <div class="filter-actions"><button class="clear-btn">Reset All</button><button class="apply-btn">Apply <span>→</span></button></div>
+</div>
+</section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<section class="code-grid">
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;div class="filter-panel premium-panel"&gt;
+  &lt;div class="filter-header"&gt;&lt;/div&gt;
+  &lt;div class="filter-search"&gt;&lt;/div&gt;
+  &lt;div class="filter-section"&gt;
+    &lt;div class="section-heading"&gt;&lt;/div&gt;
+    &lt;div class="filter-options"&gt;
+      &lt;label class="radio-option"&gt;&lt;/label&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!-- Brand --&gt; &lt;!-- Availability --&gt;
+  &lt;!-- Storage --&gt; &lt;!-- Price Range --&gt;
+  &lt;!-- Color --&gt; &lt;!-- Sort by --&gt;
+  &lt;div class="filter-actions"&gt;
+    &lt;button class="clear-btn"&gt;&lt;/button&gt;
+    &lt;button class="apply-btn"&gt;&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.premium-panel</em> {
+  box-shadow: 0 12px 35px rgba(124, 58, 237, 0.07),
+    0 3px 8px rgba(0, 0, 0, 0.025);
+}
+
+<em>.premium-panel .filter-section</em> {
+  border: 1px solid #eeeefb;
+  background: #fff;
+}
+
+<em>.premium-panel .brand-pill::before</em> {
+  transform: translateY(165%);
+}
+
+<em>.price-slider::before</em> {
+  background: linear-gradient(to right,
+    #e8e8fa 0%, #e8e8fa var(--range-start, 50%),
+    #8b5cf6 var(--range-start, 50%),
+    #8b5cf6 var(--range-end, 90%),
+    #e8e8fa var(--range-end, 90%), #e8e8fa 100%);
+}</code></pre></div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
